@@ -9,3 +9,5 @@ In a nutshell, the interface is very simple and straightforward:
 - When reading you specify a default value that will be returned if the section/key pair passed does not exist, or the stored value could not be converted to the desired type.
 
 For convenience, the top-level unit of this project (CCR.PrefsIniFile.pas) provides a factory function for creating a TCustomIniFile instance applicable for the current platform; however, you can also use the Android and iOS/OS X implementations directly if you prefer (TAndroidPreferencesIniFile and TApplePreferencesIniFile, sitting in the CCR.PrefsIniFile.Android.pas and CCR.PrefsIniFile.Apple.pas units respectively).
+
+**Important note:** reflecting the underlying APIs, both TAndroidPreferencesIniFile and TApplePreferencesIniFile are case sensitive with respect to section and key names.
